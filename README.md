@@ -32,7 +32,7 @@ https://raw.githubusercontent.com/michael0668/GKD-Subscription/refs/heads/main/s
 | WPS Office / 闲鱼 | 11 |
 | …（其余 33 个应用） | 1~9 |
 
-> 其中微信、主题商店额外包含本人的自定义规则（小程序视频广告跳过、关闭弹窗卡片），与提取规则互补、无冲突。
+> 其中微信、主题商店、酷安额外包含本人的自定义规则（小程序视频广告跳过、关闭弹窗卡片、酷安开屏广告跳过），与提取规则互补、无冲突。
 
 ### 2. 全局规则（globalGroups / categories）
 
@@ -60,6 +60,7 @@ https://raw.githubusercontent.com/michael0668/GKD-Subscription/refs/heads/main/s
 
 ## 更新日志
 
+- **v11** (2026-11-26)：酷安「开屏广告」新增跳过规则（`ad_container` 内由广告 SDK 自绘的跳过 View，无 id/text，按结构 + 兄弟序号定位；快照 1795672595714）。
 - **v10** (2026-11-13)：删除微信「小程序优惠弹窗-关闭X按钮」规则（该 X 是 WebView 内 HTML 元素，gkd 无法定位，且误触了"关闭小程序"胶囊按钮）。
 - **v9** (2026-11-13)：微信「小程序优惠弹窗-关闭X按钮」改用 `clickCenter` 坐标点击（微信广告按钮对无障碍事件不响应）。
 - **v8** (2026-11-13)：微信「小程序优惠弹窗-关闭X按钮」改为通用版本（移除 Activity 限定，覆盖所有小程序页面）。

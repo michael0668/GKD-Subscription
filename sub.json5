@@ -1,7 +1,7 @@
 {
   id: 1001,
   name: "michael0668 规则",
-  version: 10,
+  version: 11,
   author: "michael0668",
   updateUrl: "https://raw.githubusercontent.com/michael0668/GKD-Subscription/refs/heads/main/sub.json5",
   checkUpdateUrl: "https://raw.githubusercontent.com/michael0668/GKD-Subscription/refs/heads/main/sub.json5",
@@ -13035,6 +13035,11 @@
                 "https://i.gkd.li/i/27078867",
                 "https://i.gkd.li/i/27380329",
               ],
+            },
+            {
+              key: 4,
+              actionMaximum: 1,
+              matches: "@View[clickable=true][childCount=0][width<200&&height<200][visibleToUser=true] <(3) FrameLayout < FrameLayout < [vid=\"ad_container\"]",
             },
           ],
           order: -10,
