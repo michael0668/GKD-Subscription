@@ -1,7 +1,7 @@
 {
   id: 1001,
   name: "michael0668 规则",
-  version: 11,
+  version: 12,
   author: "michael0668",
   updateUrl: "https://raw.githubusercontent.com/michael0668/GKD-Subscription/refs/heads/main/sub.json5",
   checkUpdateUrl: "https://raw.githubusercontent.com/michael0668/GKD-Subscription/refs/heads/main/sub.json5",
@@ -5545,6 +5545,16 @@
                 "https://i.gkd.li/i/16920797",
               ],
               excludeSnapshotUrls: "https://i.gkd.li/i/16958795",
+            },
+            {
+              key: 1,
+              activityIds: [
+                ".plugin.appbrand.ui.AppBrandUI",
+                ".plugin.appbrand.ui.AppBrandUI00",
+              ],
+              actionMaximum: 1,
+              action: "clickCenter",
+              matches: "@TextView[text=\"关闭\"][childCount=0][width<400][height<200][visibleToUser=true] <n WebView",
             },
           ],
           enable: true,
