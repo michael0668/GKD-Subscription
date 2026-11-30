@@ -1,7 +1,7 @@
 {
   id: 1001,
   name: "michael0668 规则",
-  version: 12,
+  version: 13,
   author: "michael0668",
   updateUrl: "https://raw.githubusercontent.com/michael0668/GKD-Subscription/refs/heads/main/sub.json5",
   checkUpdateUrl: "https://raw.githubusercontent.com/michael0668/GKD-Subscription/refs/heads/main/sub.json5",
@@ -13018,8 +13018,8 @@
             },
             {
               key: 2,
-              actionCd: 300,
-              actionMaximum: 5,
+              actionCd: 1000,
+              actionMaximum: 10,
               excludeMatches: "[text*=\"搜索\"]",
               matches: "[text*=\"跳过\" || text*=\"Skip\"][!(vid=\"text_view\" || vid=\"title_view\")][text.length<10][width<500 && height<300][visibleToUser=true]",
               snapshotUrls: [
